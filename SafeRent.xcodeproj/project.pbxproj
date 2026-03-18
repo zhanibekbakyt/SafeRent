@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C5C716A8D46453E93B7FB5A /* SafeRentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC40CC33614643A2B7379E8C /* SafeRentApp.swift */; };
+		1DCFBA3B4EE141FF8F00221F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57748F5050BD4B24A800719C /* MainTabView.swift */; };
+		1E2CBC2B9B8A407C93E0A43C /* AddApartmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2DF19FDCBD49D099998D1C /* AddApartmentView.swift */; };
+		41E7B486DF9B413EB01320EA /* LandlordViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6098F354E9A140CA81D86570 /* LandlordViews.swift */; };
+		7BE0F0A1293E466880102DE9 /* ChatAndProfileViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44333E90A1144399AFA1ED1A /* ChatAndProfileViews.swift */; };
+		809768F4BEB74445B0239C80 /* SplashOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1996F5DC15B4732B4A7EF0B /* SplashOnboardingView.swift */; };
+		964DD8A576BE4C38B9E5D6C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A04DD550130144578F641F41 /* Assets.xcassets */; };
+		A60F258AF1B147E58995940F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43F9DCD4AB0C4CABA3B5C90C /* Models.swift */; };
+		BE8D7A166DBE43D78E140324 /* ContractsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4D20A1E42B48378E5024D5 /* ContractsView.swift */; };
+		D08B5204B793492AAE852B98 /* ApartmentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E957E1F54AC44572BF0D630C /* ApartmentDetailView.swift */; };
+		D114EE9021844A779C4BD0BC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE6B8D5E3CC472E8C385877 /* HomeView.swift */; };
+		E003ABAA0FEB4C4C98C4398B /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D433FF996FF41889CE4F157 /* AuthViews.swift */; };
+		E7B25A1417F042BA9A21C813 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92AD655807044EBAA8713FB3 /* AppState.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2D433FF996FF41889CE4F157 /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViews.swift; sourceTree = "<group>"; };
+		43F9DCD4AB0C4CABA3B5C90C /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		44333E90A1144399AFA1ED1A /* ChatAndProfileViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatAndProfileViews.swift; sourceTree = "<group>"; };
+		57748F5050BD4B24A800719C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		6098F354E9A140CA81D86570 /* LandlordViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandlordViews.swift; sourceTree = "<group>"; };
+		69D8A608D617490B8DFA814F /* SafeRent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SafeRent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		766495BD692E43F89BDB0072 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		92AD655807044EBAA8713FB3 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		9CE6B8D5E3CC472E8C385877 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A04DD550130144578F641F41 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC40CC33614643A2B7379E8C /* SafeRentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeRentApp.swift; sourceTree = "<group>"; };
+		BD2DF19FDCBD49D099998D1C /* AddApartmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddApartmentView.swift; sourceTree = "<group>"; };
+		E1996F5DC15B4732B4A7EF0B /* SplashOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashOnboardingView.swift; sourceTree = "<group>"; };
+		E957E1F54AC44572BF0D630C /* ApartmentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApartmentDetailView.swift; sourceTree = "<group>"; };
+		ED4D20A1E42B48378E5024D5 /* ContractsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContractsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F45A1C7F78F54C228440FA76 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		39F538F835BF4959BB0B0376 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69D8A608D617490B8DFA814F /* SafeRent.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B425FDEF1A6541D0BDF316B9 = {
+			isa = PBXGroup;
+			children = (
+				D7D4534C1B8D49D9B02C646A /* SafeRent */,
+				39F538F835BF4959BB0B0376 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D7D4534C1B8D49D9B02C646A /* SafeRent */ = {
+			isa = PBXGroup;
+			children = (
+				BC40CC33614643A2B7379E8C /* SafeRentApp.swift */,
+				43F9DCD4AB0C4CABA3B5C90C /* Models.swift */,
+				92AD655807044EBAA8713FB3 /* AppState.swift */,
+				E1996F5DC15B4732B4A7EF0B /* SplashOnboardingView.swift */,
+				2D433FF996FF41889CE4F157 /* AuthViews.swift */,
+				57748F5050BD4B24A800719C /* MainTabView.swift */,
+				9CE6B8D5E3CC472E8C385877 /* HomeView.swift */,
+				E957E1F54AC44572BF0D630C /* ApartmentDetailView.swift */,
+				ED4D20A1E42B48378E5024D5 /* ContractsView.swift */,
+				6098F354E9A140CA81D86570 /* LandlordViews.swift */,
+				BD2DF19FDCBD49D099998D1C /* AddApartmentView.swift */,
+				44333E90A1144399AFA1ED1A /* ChatAndProfileViews.swift */,
+				A04DD550130144578F641F41 /* Assets.xcassets */,
+				766495BD692E43F89BDB0072 /* Info.plist */,
+			);
+			path = SafeRent;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9725BCD59121497DB86E9A6E /* SafeRent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89EE7D197C8F4D3FA075618C /* Build configuration list for PBXNativeTarget "SafeRent" */;
+			buildPhases = (
+				15779ED29C394665804462AA /* Sources */,
+				F45A1C7F78F54C228440FA76 /* Frameworks */,
+				725D982AD78142DDB5732499 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SafeRent;
+			productName = SafeRent;
+			productReference = 69D8A608D617490B8DFA814F /* SafeRent.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86BA329DAA3A443390907D41 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					9725BCD59121497DB86E9A6E = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 7D95EF886C7A471EB438FC34 /* Build configuration list for PBXProject "SafeRent" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B425FDEF1A6541D0BDF316B9;
+			productRefGroup = 39F538F835BF4959BB0B0376 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9725BCD59121497DB86E9A6E /* SafeRent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		725D982AD78142DDB5732499 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				964DD8A576BE4C38B9E5D6C0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		15779ED29C394665804462AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C5C716A8D46453E93B7FB5A /* SafeRentApp.swift in Sources */,
+				A60F258AF1B147E58995940F /* Models.swift in Sources */,
+				E7B25A1417F042BA9A21C813 /* AppState.swift in Sources */,
+				809768F4BEB74445B0239C80 /* SplashOnboardingView.swift in Sources */,
+				E003ABAA0FEB4C4C98C4398B /* AuthViews.swift in Sources */,
+				1DCFBA3B4EE141FF8F00221F /* MainTabView.swift in Sources */,
+				D114EE9021844A779C4BD0BC /* HomeView.swift in Sources */,
+				D08B5204B793492AAE852B98 /* ApartmentDetailView.swift in Sources */,
+				BE8D7A166DBE43D78E140324 /* ContractsView.swift in Sources */,
+				41E7B486DF9B413EB01320EA /* LandlordViews.swift in Sources */,
+				1E2CBC2B9B8A407C93E0A43C /* AddApartmentView.swift in Sources */,
+				7BE0F0A1293E466880102DE9 /* ChatAndProfileViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5938A53108C642A4A3B67F3F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		67676135A252446B9BB2EFF4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7EDCCB6F7D2049819D7A74C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSTCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WTYLA8XWL7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SafeRent/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LE_SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saferent.app;
+				PRODUCT_NAME = SafeRent;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A73E86428B224F2CB80E29EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSTCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WTYLA8XWL7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SafeRent/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LE_SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saferent.app;
+				PRODUCT_NAME = SafeRent;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7D95EF886C7A471EB438FC34 /* Build configuration list for PBXProject "SafeRent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5938A53108C642A4A3B67F3F /* Debug */,
+				67676135A252446B9BB2EFF4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89EE7D197C8F4D3FA075618C /* Build configuration list for PBXNativeTarget "SafeRent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EDCCB6F7D2049819D7A74C4 /* Debug */,
+				A73E86428B224F2CB80E29EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86BA329DAA3A443390907D41 /* Project object */;
+}
